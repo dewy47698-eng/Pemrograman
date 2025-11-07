@@ -1,0 +1,18 @@
+# Pemrograman
+#Nilai Variabel
+a=10
+b=20
+c=30
+d=40
+#oprasi penjumblahan
+hasil= a + b + c + d
+print("Hasil penjumblahan=",hasil)
+#oprasi pengurangan
+hasil= a-b-c-d
+print("Hasil pengurangan=",hasil)
+#oprasi perkalian
+hasil=a*b*c*d
+print("hasil perkalian",hasil)
+#oprasi pembagian
+hasil=a/b/c/d
+print("hasil pembagian",hasil)
